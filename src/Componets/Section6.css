@@ -1,0 +1,13 @@
+.question{
+    padding: 60px 120px ;
+    text-align: center;
+    background-color: black;
+    color: white;
+}
+.question div{
+    display: flex;
+    padding:36px;
+    justify-content: space-between;
+    background-color: #29282F;
+    margin-top: 5px;
+}

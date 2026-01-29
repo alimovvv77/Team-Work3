@@ -1,0 +1,54 @@
+.reviews{
+    background-color: black;
+    color: white;
+    padding: 72px 120px;
+}
+.reviewtext{
+    text-align: center;
+    gap: 12px;
+}
+.reviewtext h1{
+    font-family: Manrope;
+    font-weight: 700;
+    font-style: Bold;
+    font-size: 68px;
+    line-height: 74px;
+    letter-spacing: 0%;
+}
+.reviewtext h3{
+    font-family: Manrope;
+    font-weight: 600;
+    font-style: SemiBold;
+    font-size: 24px;
+    line-height: 30px;
+    letter-spacing: -5%;
+    text-align: center;
+
+}
+.reviewcards{
+    padding-top: 20px;
+    display: flex;
+    gap: 20px;
+}
+.reviewcard{
+    background: linear-gradient(0deg, #03271e, #03271e);
+    padding: 20px;
+    border-radius: 10px;
+    padding: 30px 20px 50px 20px;
+    row-gap: 20px;
+}
+.reviewcards p{
+    font-family: Manrope;
+    font-weight: 600;
+    font-style: SemiBold;
+    font-size: 22px;
+    line-height: 27px;
+    letter-spacing: -6%;
+}
+.reviewcard .smallcard{
+    display: flex;
+    gap: 10px;
+}
+
+
+

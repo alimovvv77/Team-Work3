@@ -1,0 +1,129 @@
+.trafic{
+    background-color: black;
+    text-align: center;
+    padding: 72px 120px;
+    color: white;
+}
+.trafic h1{
+    font-family: Manrope;
+    font-weight: 700;
+    font-style: Bold;
+    font-size: 68px;
+    line-height: 74px;
+    letter-spacing: 0%;
+    padding-bottom: 50px;
+}
+.cardscon{
+    display: flex;
+    justify-content: center;
+    gap:30px;
+    align-items: center;
+}
+.cards{
+    width: 400px;
+    height: 720px;
+    border-radius: 10px;
+    background-color:rgb(26, 25, 25);
+    text-align: start;
+    padding-left: 15px;
+}
+
+.textal{
+    text-align: center;
+    padding: 44px 15px;
+
+}
+.cards .vites{
+    display: flex;
+    gap: 20px;
+    align-items: center;
+    padding-top: 30px;
+}
+.cards .vites2{
+    display: flex;
+    gap: 20px;
+    align-items: center;
+}
+.cards button{
+    width: 322px;
+    height: 56px;
+    border-radius:8px;
+    margin: 10px;
+    background-color: #10A37F;
+}
+.cards h2{
+    font-family: Manrope;
+    font-weight: 700;
+    font-style: Bold;
+    font-size: 40px;
+    line-height: 42px;
+    letter-spacing: -4%;
+}
+.cards h3{
+    font-family: Manrope;
+    font-weight: 600;
+    font-style: SemiBold;
+    font-size: 38px;
+    line-height: 38px;
+    letter-spacing: -4%;
+}
+
+.cards2{
+    width: 400px;
+    height: 790px;
+    border-radius: 10px;
+    background-color:rgb(26, 25, 25);
+    text-align: start;
+    padding-left: 15px;
+}
+
+.textal{
+    text-align: center;
+    padding: 44px 15px;
+
+}
+.cards2 .vites{
+    display: flex;
+    gap: 20px;
+    align-items: center;
+    padding-top: 30px;
+}
+.cards2 .vites2{
+    display: flex;
+    gap: 20px;
+    align-items: center;
+}
+.cards2 button{
+    width: 322px;
+    height: 56px;
+    border-radius:8px;
+    margin: 10px;
+    background-color: white;
+    color: #10A37F;
+    border: none;
+}
+.cards2 h2{
+    font-family: Manrope;
+    font-weight: 700;
+    font-style: Bold;
+    font-size: 40px;
+    line-height: 42px;
+    letter-spacing: -4%;
+}
+.cards2 h3{
+    font-family: Manrope;
+    font-weight: 600;
+    font-style: SemiBold;
+    font-size: 38px;
+    line-height: 38px;
+    letter-spacing: -4%;
+}
+.toptext{
+    padding: 10px 24px;
+    background-color: white;
+    color: #10A37F;
+    border-radius: 93px;
+    position: relative;
+    margin-bottom: 40px;
+    margin-top: -60px;
+}

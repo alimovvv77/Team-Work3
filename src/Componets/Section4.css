@@ -1,0 +1,59 @@
+.journey{
+    background-color: black;
+    color: white;
+    padding:0 120px;
+    display: flex;
+}
+.journeytext{
+    padding-top: 60px;
+}
+.journeytext h2{
+    font-family: Manrope;
+    font-weight: 600;
+    font-style: SemiBold;
+    font-size: 38px;
+    line-height: 48px;
+    letter-spacing: -4%;
+}
+.journeytext2 p{
+    font-family: Manrope;
+    font-weight: 600;
+    font-style: SemiBold;
+    font-size: 30px;
+    line-height: 40px;
+    letter-spacing: -2%;
+}
+h1{
+    background-color: black;
+    color: white;
+    text-align: center;
+    font-family: Manrope;
+    font-weight: 700;
+    font-style: Bold;
+    font-size: 68px;
+    line-height: 74px;
+    letter-spacing: 0%;
+
+}
+
+.journeytext2{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding-top: 60px;
+}
+.journeytext .underline{
+    padding: 48px 0 0 76px;
+    text-decoration: underline;
+    font-family: Manrope;
+    font-weight: 500;
+    font-style: Medium;
+    font-size: 28px;
+    line-height: 40px;
+    letter-spacing: -2%;
+    text-decoration-style: solid;
+    text-decoration-thickness: 0%;
+}
+.journey .journeyimg{
+    padding: 80px 0 0 170px;
+}
